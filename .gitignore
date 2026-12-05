@@ -1,0 +1,7 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+# Do not commit private files or original source without checking licence.
+# Add raw data only after verifying redistribution permission.
